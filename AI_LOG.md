@@ -11,9 +11,9 @@ Copy the five lines below for each entry, and fill them in.
 Entry 1 is required this week. Step 8 of the handout tells you what to do.
 
 ### Entry 1: two solutions, compared
+- **The prompt (or a summary of it):** Asked for two ways to filter journal entries by search query and compare how their steps grow with list size.
+- **What the AI produced:** Gave a `where`/`contains` filter chain and a manual `for`-loop builder, stating that both take steps proportional to list length while the loop makes fewer intermediate objects.
+- **What was wrong or missing, and how I found it:** Both approaches passed the search tests cleanly, and I verified the step-growth claim by tracing empty, matching, and non-matching queries across small and larger lists—both worked and matched expected results because every entry title still has to be checked once.
+- **What I changed:** Kept the `where`/`contains` version because it reads concisely for the list pipeline, and named the cleaned search text `normalizedQuery` for clarity.
+- **One thing I learned:** Comparing two working solutions side by side makes it easier to judge readability and step growth without guessing.
 
-- **The prompt (or a summary of it):**
-- **What the AI produced:**
-- **What was wrong or missing, and how I found it:**
-- **What I changed:**
-- **One thing I learned:**
